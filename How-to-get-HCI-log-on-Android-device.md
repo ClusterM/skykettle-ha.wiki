@@ -40,3 +40,5 @@ Use the `adb bugreport filename` command to generate a bug report, which will cr
 ### Step 7: Send this file to me
 
 Create [Issue](https://github.com/ClusterM/skykettle-ha/issues), describe your problem, write which Kettle you using and the firmware version. Attach the `btsnoop_hci.log` file and write which actions have you done during the capture process.
+
+Also, generate and attach a [Home Assistant log file](https://github.com/ClusterM/skykettle-ha/wiki/How-to-get-Home-Assistant-log) if you can.
