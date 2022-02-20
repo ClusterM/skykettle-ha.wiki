@@ -15,13 +15,13 @@ Then toggle bluetooth on and off. The log is now enabled (although it doesn’t 
 
 Crucially, you don’t need the full Android development studio. The tools can be downloaded from https://developer.android.com/studio/releases/platform-tools.html, and will need to be placed somewhere in your PATH so they can be called easily.
 
-### Step 4: Ensure your device is authorised and connected
+### Step 4: Ensure your device is authorized and connected
 
-Plug your device into you computer with a USB cable. Run adb devices to see a list of devices adb recognises. I had to unlock the phone and tap around in the USB Options section of the notification you get when the phone is plugged in to get a screen up asking me to authorise my computer before it would show as authorised:
+Plug your device into your computer with a USB cable. Run `adb` devices to see a list of devices `adb `recognizes. I had to unlock the phone and tap around in the USB Options section of the notification you get when the phone is plugged in to get a screen up asking me to authorize my computer before it would show as authorized:
 
 ![image](https://user-images.githubusercontent.com/4236181/154259088-515ceb3b-791b-441d-80c2-42017daa0be8.png)
 
-Once authorised, `adb` will show the device as attached:
+Once authorized, `adb` will show the device as attached:
 
 ```
 $ adb devices
@@ -35,8 +35,8 @@ Start the official app and connect to the Kettle. Do some actions that can't be 
 
 ### Step 6: Generate a bug report
 
-Use the `adb bugreport filename` command to generate a bug report, which will create `filename.zip in` the current directory. In this zip, in the FS/data/log/bt directory there is the `btsnoop_hci.log` file. It can be missed on some devices, try to find it in the phone memory or SD card in this case.
+Use the `adb bugreport filename` command to generate a bug report, which will create `filename.zip in` the current directory. In this zip, in the FS/data/log/bt directory, there is the `btsnoop_hci.log` file. It can be missed on some devices, try to find it in the phone memory or SD card in this case.
 
 ### Step 7: Send this file to me
 
-Create [Issue](https://github.com/ClusterM/skykettle-ha/issues), describe your problem, write which Kettle you using and firmware version. Attach the `btsnoop_hci.log` file and write which actions have you done during the capture process.
+Create [Issue](https://github.com/ClusterM/skykettle-ha/issues), describe your problem, write which Kettle you using and the firmware version. Attach the `btsnoop_hci.log` file and write which actions have you done during the capture process.
