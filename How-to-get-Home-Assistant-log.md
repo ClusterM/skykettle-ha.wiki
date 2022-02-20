@@ -31,4 +31,4 @@ Download `homeassistant.log` file from the Home Assistant directory.
 
 Create [Issue](https://github.com/ClusterM/skykettle-ha/issues), describe your problem, write which Kettle you using and the firmware version. Attach the `homeassistant.log` file and write which actions have you done.
 
-Also, generate and send me a [BLE log file](https://github.com/ClusterM/skykettle-ha/wiki/How-to-get-HCI-log-on-Android-device) if you can.
+Also, generate and attach a [BLE log file](https://github.com/ClusterM/skykettle-ha/wiki/How-to-get-HCI-log-on-Android-device) if you can.
