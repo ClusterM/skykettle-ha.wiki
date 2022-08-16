@@ -27,7 +27,7 @@ Do some actions that can't be done using Home Assistant: pair with the kettle if
 
 Download `homeassistant.log` file from the Home Assistant directory.
 
-### Step 7: Send this file to me
+### Step 5: Send this file to me
 
 Create [Issue](https://github.com/ClusterM/skykettle-ha/issues), describe your problem, write which Kettle you using and the firmware version. Attach the `homeassistant.log` file and write which actions have you done.
 
